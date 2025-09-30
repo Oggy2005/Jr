@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Penguin 🎉</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffb6c1, #87cefa);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      color: #fff;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 3em;
+      text-shadow: 2px 2px #ff69b4;
+    }
+    .btn {
+      background: #ff69b4;
+      border: none;
+      padding: 15px 30px;
+      margin-top: 20px;
+      border-radius: 25px;
+      font-size: 1.2em;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ff1493;
+    }
+    /* Popup styling */
+    #popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    }
+    #popupContent {
+      background: #fff;
+      color: #333;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 300px;
+      animation: pop 0.5s ease;
+    }
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    #popup button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday, Penguin 🐧 Junior! 🎂💙</h1>
+  <p>I have a little surprise for you... 👀</p>
+
+  <button class="btn" onclick="showPopup()">💌 Unlock Your Secret Message 💌</button>
+
+  <!-- Popup -->
+  <div id="popup">
+    <div id="popupContent">
+      <h2>🎁 Surprise! 🎁</h2>
+      <p>Are you ready, Penguin? 🐧💙</p>
+      <button onclick="goToMessage()">Yes! 😍</button>
+      <button onclick="closePopup()">Not yet 😅</button>
+    </div>
+  </div>
+
+  <script>
+    function showPopup() {
+      document.getElementById('popup').style.display = 'flex';
+    }
+    function closePopup() {
+      document.getElementById('popup').style.display = 'none';
+    }
+    function goToMessage() {
+      window.location.href = "message.html";
+    }
+  </script>
+</body>
+</html>
